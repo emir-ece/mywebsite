@@ -63,7 +63,7 @@ const Main = () => {
                 <HashLink smooth to={"#skills"}>Skills</HashLink>
             </nav>
             <main>
-                <img src={"assets/me.jpg"} />
+                <img src={"assets/me.JPG"} />
                 <h1>Emir Koç</h1>
                 <label>
                     Artificial Intelligence/Machine Learning
